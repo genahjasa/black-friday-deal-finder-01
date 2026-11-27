@@ -1,0 +1,17 @@
+# Bargain Beacon build output and local tooling leftovers.
+# The entry itself is only app/, screenshots/, main.ts, serve.ts, vendor/,
+# LICENSE, README.md, shots.json and .makefun/owner.json.
+
+# Local grader output (MAKEFUN_OUTPUT_DIR=out node main.ts)
+/out/
+
+# Editor and OS clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node leftovers (this entry uses no npm dependencies)
+node_modules/
+npm-debug.log*
